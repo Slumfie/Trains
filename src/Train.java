@@ -1,3 +1,8 @@
+/**
+ * this class contains data to model a train and his current status
+ * more general info like the train type should be put into a superclass (eg.
+ * the am96 and so on)
+ */
 public class Train {
 
   private String code;
